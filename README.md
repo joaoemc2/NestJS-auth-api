@@ -23,7 +23,7 @@
 
 ## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+API de autenticação com NestJs, Prisma e Postgresql.
 
 ## Project setup
 
